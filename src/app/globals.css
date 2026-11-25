@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --background: #040407;
+  --foreground: #f5f3ff;
+  --surface: #0b0b14;
+  --neon-pink: #ff2e93;
+  --neon-purple: #a855f7;
+  --neon-cyan: #00f0ff;
+  --sunset-amber: #ff7b54;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-display: var(--font-syne);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  background-color: #040407;
+  color: #f5f3ff;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #040407;
+  color: #f5f3ff;
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-syne), system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+/* Subtle cinematic film grain without blocking clicks */
+.vice-grain {
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.06) 1px,
+    transparent 0
+  );
+  background-size: 3px 3px;
+}
+
+/* Perspective night highway grid */
+.vice-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 240, 255, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 46, 147, 0.14) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Tasteful glass panel */
+.vice-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(16, 16, 29, 0.78),
+    rgba(8, 8, 15, 0.65)
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Neon hairline glow */
+.vice-border-glow {
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 20px 60px -15px rgba(255, 46, 147, 0.16),
+    0 10px 40px -15px rgba(0, 240, 255, 0.12);
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #040407;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff2e93, #a855f7, #00f0ff);
+  border-radius: 9999px;
+}
